@@ -40,7 +40,7 @@ test('author portfolios are keyboard accessible links and citation wording remai
 
 test('profile filters and Home restore the full list', () => {
   render(<App />);
-  const filter = screen.getByRole('button',{name:'privacy & data rights in AI'});
+  const filter = screen.getByRole('button',{name:'privacy & data rights'});
   fireEvent.click(filter);
   expect(filter).toHaveAttribute('aria-pressed','true');
   expect(screen.queryByText(publications[0].title)).not.toBeInTheDocument();
@@ -53,7 +53,7 @@ test.each(['list', '3d'])('mobile %s filters scroll the breadcrumb to the top', 
   mobile=true;
   render(<App />);
   if (view==='3d') fireEvent.click(screen.getByRole('button',{name:'3D view'}));
-  fireEvent.click(screen.getByRole('button',{name:'privacy & data rights in AI'}));
+  fireEvent.click(screen.getByRole('button',{name:'privacy & data rights'}));
   expect(Element.prototype.scrollIntoView).toHaveBeenCalledWith({block:'start',behavior:'smooth'});
   expect(Element.prototype.scrollIntoView.mock.instances[0]).toBe(document.querySelector('[data-filter-heading]'));
 });
@@ -109,6 +109,24 @@ test('3D selection has related thumbnails, Escape closes, and List remains avail
   expect(screen.queryByRole('region',{name:publications[0].title})).not.toBeInTheDocument();
   fireEvent.click(screen.getByRole('button',{name:'List view'}));
   expect(screen.getByRole('heading',{name:'Publications'})).toBeInTheDocument();
+});
+
+test('3D detail links its title and shows the full-width image before divided related work', () => {
+  render(<App />);
+  fireEvent.click(screen.getByRole('button',{name:'3D view'}));
+  const project=sceneProjects.find(p=>p.id===publications[0].id);
+  fireEvent.click(screen.getByRole('button',{name:`Select ${project.title}`}));
+  const panel=screen.getByRole('region',{name:project.title});
+  const titleLink=within(panel).getByRole('link',{name:project.title});
+  expect(titleLink).toHaveAttribute('href',project.url);
+  expect(titleLink).toHaveAttribute('target','_blank');
+  expect(within(panel).queryByText('Selected project')).not.toBeInTheDocument();
+  expect(within(panel).queryByText('Read publication')).not.toBeInTheDocument();
+  expect(panel.querySelector('.selected-image img')).toHaveAttribute('src',project.image);
+  const image=panel.querySelector('.selected-image');
+  const divider=panel.querySelector('.selected-related-divider');
+  expect(divider.querySelector('.divider')).toBeInTheDocument();
+  expect(image.compareDocumentPosition(divider) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
 });
 
 test('related work changes the 3D detail panel instead of navigating externally', () => {

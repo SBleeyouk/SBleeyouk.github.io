@@ -4,7 +4,7 @@ import spatial from './data/spatial.json';
 import { buildSpatialProjects } from './spatial';
 
 export const filters = {
-  ethics: 'privacy & data rights in AI',
+  ethics: 'privacy & data rights',
   systems: 'Interactive systems for human agency',
   art: 'Art & Design',
 };

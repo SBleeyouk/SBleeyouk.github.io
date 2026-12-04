@@ -54,8 +54,8 @@ function Profile({ filter, setFilter }) {
     <h1>Saetbyeol LeeYouk</h1>
     <p className="affiliation">Researcher, MIT Media Lab</p>
     <div className="bio">
-      <p>I’m a master’s candidate in the MIT Media Lab’s Critical Matter Group, advised by Prof. Behnaz Farahi.</p>
-      <p>My research explores trust and accountability in AI-mediated environments. I research {topic('ethics', 'privacy & data rights in AI')} and build {topic('systems', 'interactive systems for human agency')}, helping people understand and control how AI mediates their lives.<br />To engage broader publics, I work through {topic('art', 'art & design')}, making invisible algorithmic processes tangible and raising awareness of their societal implications.</p>
+      <p>I’m a masters candidate in the MIT Media Lab’s Critical Matter Group, advised by Prof. Behnaz Farahi.</p>
+      <p>My research explores trust and accountability in AI-mediated information environments. I research {topic('ethics', 'privacy & data rights')} and build {topic('systems', 'interactive systems for human agency')}, helping people understand and control how AI mediates their lives.<br />To engage broader publics, I work through {topic('art', 'art & design')}, making invisible algorithmic processes tangible and raising awareness of their societal implications.</p>
     </div>
     <nav className="profile-links" aria-label="Profile links">
       <a href="/saetbyeol-cv-mit.pdf" target="_blank" rel="noreferrer">CV<span className="sr-only"> (opens in a new tab)</span></a>
@@ -155,16 +155,19 @@ function SelectedDetails({ project, close, mobile, trigger, selectRelated }) {
     if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first.focus(); }
   };
   const related = (project.related || []).map(findProject).filter(Boolean);
+  const externalUrl = project.url || descriptionUrl(project);
   return <>
     {mobile && <div className="sheet-scrim" onClick={close} aria-hidden="true" />}
     <section className="selected-details" ref={ref} role={mobile ? 'dialog' : 'region'} aria-modal={mobile || undefined} aria-labelledby={titleId} onKeyDown={trap}>
       <button className="close-selection" onClick={close} aria-label="Close selection">×</button>
-      <p className="eyebrow">Selected project</p><h2 id={titleId}>{project.title}</h2>
-      {project.authors && <p className="selected-authors"><Authors text={project.authors} /></p>}
-      {project.venue && <p className="selected-venue">{project.venue}</p>}
-      {project.description && <p>{project.description}</p>}
-      {(project.url || descriptionUrl(project)) && <a href={project.url || descriptionUrl(project)} target="_blank" rel="noreferrer">{project.url ? 'Read publication' : 'Project description'}</a>}
-      {related.length > 0 && <><p className="eyebrow related-heading">Related work</p><div className="related-list">{related.map(item => <button key={item.id} type="button" onClick={() => selectRelated(item)} className="related-item"><Thumbnail project={item} /><span>{item.title}</span></button>)}</div></>}
+      <header className="selected-summary">
+        <h2 id={titleId}>{externalUrl ? <a className="selected-title-link" href={externalUrl} target="_blank" rel="noopener noreferrer">{project.title}<span className="title-link-arrow" aria-hidden="true"> ↗</span></a> : project.title}</h2>
+        {project.authors && <p className="selected-authors"><Authors text={project.authors} /></p>}
+        {project.venue && <p className="selected-venue">{project.venue}</p>}
+        {project.description && <p className="selected-description">{project.description}</p>}
+      </header>
+      {project.image && <div className="selected-image"><Thumbnail project={project} /></div>}
+      {related.length > 0 && <><div className="selected-related-divider"><Divider /></div><p className="eyebrow related-heading">Related work</p><div className="related-list">{related.map(item => <button key={item.id} type="button" onClick={() => selectRelated(item)} className="related-item"><Thumbnail project={item} /><span>{item.title}</span></button>)}</div></>}
       <button className="back-to-projects" onClick={close}>Back to all projects</button>
     </section>
   </>;
