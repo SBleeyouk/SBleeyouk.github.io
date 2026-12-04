@@ -1,0 +1,20 @@
+{
+  "name": "saetbyeol-portfolio-redesign",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "start": "node scripts/run.cjs start",
+    "build": "node scripts/run.cjs build",
+    "check": "node scripts/check.cjs",
+    "test": "node ../node_modules/react-scripts/bin/react-scripts.js test --watchAll=false --runInBand"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-scripts": "5.0.1"
+  },
+  "browserslist": {
+    "production": [">0.2%", "not dead", "not op_mini all"],
+    "development": ["last 1 chrome version", "last 1 firefox version", "last 1 safari version"]
+  }
+}

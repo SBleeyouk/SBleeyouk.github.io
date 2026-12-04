@@ -1,0 +1,100 @@
+[
+  {
+    "originalName": "thumbnail-01.gif",
+    "animation": "/media/optimized/mujigae.webp",
+    "poster": "/media/optimized/mujigae-still.png",
+    "originalBytes": 3342082,
+    "optimizedBytes": 1172890,
+    "sourceDimensions": [
+      400,
+      225
+    ],
+    "outputWidth": 400,
+    "sourceDuration": "7.140000",
+    "fps": 12.5
+  },
+  {
+    "originalName": "thumbnail-05.gif",
+    "animation": "/media/optimized/guardian-of-makers.webp",
+    "poster": "/media/optimized/guardian-of-makers-still.png",
+    "originalBytes": 2458394,
+    "optimizedBytes": 261342,
+    "sourceDimensions": [
+      739,
+      415
+    ],
+    "outputWidth": 640,
+    "sourceDuration": "3.980000",
+    "fps": 12.5
+  },
+  {
+    "originalName": "thumbnail-10.gif",
+    "animation": "/media/optimized/barrier-free-music.webp",
+    "poster": "/media/optimized/barrier-free-music-still.png",
+    "originalBytes": 4807725,
+    "optimizedBytes": 757432,
+    "sourceDimensions": [
+      1280,
+      720
+    ],
+    "outputWidth": 640,
+    "sourceDuration": "5.770000",
+    "fps": 12.5
+  },
+  {
+    "originalName": "thumbnail-07.gif",
+    "animation": "/media/optimized/the-doxr.webp",
+    "poster": "/media/optimized/the-doxr-still.png",
+    "originalBytes": 6190162,
+    "optimizedBytes": 2266188,
+    "sourceDimensions": [
+      400,
+      225
+    ],
+    "outputWidth": 400,
+    "sourceDuration": "14.400000",
+    "fps": 12.5
+  },
+  {
+    "originalName": "thumbnail-03.gif",
+    "animation": "/media/optimized/testimony-continues.webp",
+    "poster": "/media/optimized/testimony-continues-still.png",
+    "originalBytes": 52696706,
+    "optimizedBytes": 2740014,
+    "sourceDimensions": [
+      1280,
+      720
+    ],
+    "outputWidth": 640,
+    "sourceDuration": "20.850000",
+    "fps": 12.5
+  },
+  {
+    "originalName": "creative-ofd-thumbnail.gif",
+    "animation": "/media/optimized/ocean-of-dreams.webp",
+    "poster": "/media/optimized/ocean-of-dreams-still.png",
+    "originalBytes": 1467190982,
+    "optimizedBytes": 4827160,
+    "sourceDimensions": [
+      3840,
+      2160
+    ],
+    "outputWidth": 640,
+    "sourceDuration": "12.000000",
+    "fps": 12.5
+  },
+  {
+    "originalName": "creative-machinegaze-thumbnail.gif",
+    "animation": "/media/optimized/machine-gaze.webp",
+    "poster": "/media/optimized/machine-gaze-still.png",
+    "originalBytes": 13440982,
+    "optimizedBytes": 8077306,
+    "sourceDimensions": [
+      960,
+      720
+    ],
+    "outputWidth": 960,
+    "sourceDuration": "8.430000",
+    "fps": 12.5
+  }
+]

@@ -1,0 +1,72 @@
+{
+  "unspectacular-feed": {
+    "scienceCreative": -0.72,
+    "individualCollective": 0.5,
+    "digitalEmbodied": -0.95,
+    "confidence": "medium",
+    "rationale": "A study of trust signals in social media feeds: research-led, shared information environments, primarily digital."
+  },
+  "deepfake-real-harm": {
+    "scienceCreative": -1,
+    "individualCollective": 0.95,
+    "digitalEmbodied": -0.75,
+    "confidence": "medium",
+    "rationale": "Participatory research on infrastructures for deepfake sexual-abuse response: strongly research-led and collective, with a digital setting and social consequences."
+  },
+  "cry-for-ai": {
+    "scienceCreative": 0.15,
+    "individualCollective": -0.15,
+    "digitalEmbodied": 0.95,
+    "confidence": "medium",
+    "rationale": "The same project appears as both a CHI wearable publication and a Creative wearable: a research/art bridge, worn by an individual with broader resource-awareness aims, strongly embodied."
+  },
+  "portable-somatic-wearable": {
+    "scienceCreative": -0.15,
+    "individualCollective": -0.9,
+    "digitalEmbodied": 0.9,
+    "confidence": "medium",
+    "rationale": "Research through a gaze-based somatic wearable for personal reflection: near the science/creative midpoint, individual-scale and embodied."
+  },
+  "pii-shield": {
+    "scienceCreative": -0.95,
+    "individualCollective": -0.85,
+    "digitalEmbodied": -1,
+    "confidence": "medium",
+    "rationale": "Browser-level PII controls: research-led, oriented to an individual user’s agency, and digital."
+  },
+  "fairytale-generator": {
+    "scienceCreative": -0.45,
+    "individualCollective": -0.25,
+    "digitalEmbodied": -0.85,
+    "confidence": "medium",
+    "rationale": "Published model-debiasing research with a creative story-generation interface: research-leaning, individual use with wider representational aims, digital."
+  },
+  "ocean-of-dreams": {
+    "scienceCreative": 0.9,
+    "individualCollective": 0.85,
+    "digitalEmbodied": 0.85,
+    "confidence": "medium",
+    "rationale": "Listed as a public art installation and group exhibition: creative, collective and physically situated. Detailed interaction documentation is not yet supplied."
+  },
+  "rock-talk": {
+    "scienceCreative": 1,
+    "individualCollective": 0.05,
+    "digitalEmbodied": 0.75,
+    "confidence": "low",
+    "rationale": "Current data identifies an art installation but provides no description. Creative and embodied placement follows the supplied format; interaction scale stays near the midpoint pending confirmation."
+  },
+  "testimony-continues": {
+    "scienceCreative": 0.95,
+    "individualCollective": 0.5,
+    "digitalEmbodied": 0.5,
+    "confidence": "medium",
+    "rationale": "Existing project text describes AI media art and civic collective memory: creative and collective, spanning digital generation and public exhibition."
+  },
+  "affective-city": {
+    "scienceCreative": 0.5,
+    "individualCollective": -0.75,
+    "digitalEmbodied": 1,
+    "confidence": "low",
+    "rationale": "Current data identifies a wearable but provides no description. Creative/embodied placement follows its section and format; individual-scale placement is provisional."
+  }
+}

@@ -1,0 +1,304 @@
+{
+  "publications": [
+    {
+      "id": "unspectacular-feed",
+      "title": "Unspectacular Feed: Crediting as a Trust Signal for AI-Generated Content in Social Media Feeds",
+      "authors": "Saetbyeol LeeYouk, Karrie Karahalios",
+      "venue": "Under Review",
+      "url": "https://arxiv.org/abs/2611.39021",
+      "year": "2026",
+      "image": "/media/legacy/unspectacular-thumbnail.png",
+      "hoverGif": null,
+      "tags": [
+        "systems"
+      ],
+      "position": [
+        -24.48,
+        -17.0,
+        -42.75
+      ],
+      "description": null,
+      "legacyId": null,
+      "related": [
+        "deepfake-real-harm",
+        "pii-shield"
+      ]
+    },
+    {
+      "id": "deepfake-real-harm",
+      "title": "Deepfake, Real Harm: A Participatory Approach for Imagining Infrastructures to Combat Deepfake Sexual Abuse",
+      "authors": "Saetbyeol LeeYouk, Joseph Seering",
+      "venue": "CHI 2026",
+      "url": "https://doi.org/10.1145/3772318.3790902",
+      "year": "2026",
+      "image": "/media/legacy/deepfake-thumbnail.png",
+      "hoverGif": null,
+      "tags": [
+        "ethics"
+      ],
+      "position": [
+        -34,
+        -32.3,
+        -33.75
+      ],
+      "description": null,
+      "legacyId": null,
+      "related": [
+        "unspectacular-feed",
+        "pii-shield"
+      ]
+    },
+    {
+      "id": "cry-for-ai",
+      "title": "Cry for AI: A Moss-Controlled AI Wearable for Resource-Aware Interaction",
+      "authors": "Saetbyeol LeeYouk*, Yanchen Shen*, Yuqiao Liao*, Behnaz Farahi",
+      "venue": "CHI EA 2026",
+      "url": "https://doi.org/10.1145/3772363.3799109",
+      "year": "2026",
+      "image": "/media/legacy/cry-for-ai-thumbnail.png",
+      "hoverGif": null,
+      "tags": [
+        "ethics",
+        "art"
+      ],
+      "position": [
+        5.1,
+        5.1,
+        42.75
+      ],
+      "description": null,
+      "legacyId": null,
+      "related": [
+        "portable-somatic-wearable"
+      ]
+    },
+    {
+      "id": "portable-somatic-wearable",
+      "title": "Portable Somatic Wearable: AI-Assisted Reflection Through Gaze-Derived Somatic Markers",
+      "authors": "Saetbyeol LeeYouk, Sergio Mutis, Yuxiang Cheng & Behnaz Farahi",
+      "venue": "CHI EA 2026",
+      "url": "https://doi.org/10.1145/3772363.3799134",
+      "year": "2026",
+      "image": "/media/legacy/portable-thumbnail.png",
+      "hoverGif": null,
+      "tags": [
+        "systems",
+        "art"
+      ],
+      "position": [
+        -5.1,
+        30.6,
+        40.5
+      ],
+      "description": null,
+      "legacyId": null,
+      "related": [
+        "cry-for-ai"
+      ]
+    },
+    {
+      "id": "pii-shield",
+      "title": "PII Shield: A Browser-Level Overlay for User-Controlled Personal Identifiable Information (PII) Management in AI Interactions",
+      "authors": "Max Holschneider*, Saetbyeol LeeYouk*",
+      "venue": "CHI 2026 Workshop on Ethics at the Front-End: Responsible User-Facing Design for AI Systems",
+      "url": "https://doi.org/10.48550/arXiv.2603.24895",
+      "year": "2026",
+      "image": "/media/legacy/pii-thumbnail.png",
+      "hoverGif": null,
+      "tags": [
+        "ethics",
+        "systems"
+      ],
+      "position": [
+        -32.3,
+        28.9,
+        -45
+      ],
+      "description": null,
+      "legacyId": null,
+      "related": [
+        "unspectacular-feed",
+        "deepfake-real-harm"
+      ]
+    },
+    {
+      "id": "fairytale-generator",
+      "title": "Construction of Debiased Korean AI Fairytale Generator",
+      "authors": "Jiin An*, Saetbyeol LeeYouk*, Yewon Jang*, Dasaem Jeong",
+      "venue": "Journal of Digital Contents Society, 24(7), 1513–1528.",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=SwSfjQUAAAAJ&citation_for_view=SwSfjQUAAAAJ:d1gkVwhDpl0C",
+      "year": "2023",
+      "image": null,
+      "hoverGif": null,
+      "tags": [
+        "ethics",
+        "systems"
+      ],
+      "position": [
+        -15.3,
+        8.5,
+        -38.25
+      ],
+      "description": null,
+      "legacyId": 2,
+      "related": [
+        "pii-shield"
+      ]
+    }
+  ],
+  "creative": [
+    {
+      "id": "cry-for-ai",
+      "title": "Cry for AI",
+      "format": "Wearable",
+      "image": "/media/legacy/creative-cry-for-ai-thumbnail.png",
+      "hoverGif": null,
+      "externalDescriptionUrl": null,
+      "legacyId": null,
+      "description": null,
+      "tags": [
+        "art",
+        "ethics"
+      ],
+      "position": [
+        5.1,
+        5.1,
+        42.75
+      ],
+      "related": []
+    },
+    {
+      "id": "ocean-of-dreams",
+      "title": "Ocean of Dreams",
+      "format": "Art Installation",
+      "image": "/media/optimized/ocean-of-dreams.webp",
+      "hoverGif": null,
+      "externalDescriptionUrl": "https://www.media.mit.edu/projects/ocean-of-dreams/overview/",
+      "legacyId": null,
+      "description": null,
+      "tags": [
+        "art",
+        "ethics"
+      ],
+      "position": [
+        30.6,
+        -28.9,
+        38.25
+      ],
+      "related": [],
+      "reducedMotionImage": "/media/optimized/ocean-of-dreams-still.png"
+    },
+    {
+      "id": "rock-talk",
+      "title": "Rock Talk",
+      "format": "Art Installation",
+      "image": "/media/legacy/creative-rocktalk-thumbnail.png",
+      "hoverGif": null,
+      "externalDescriptionUrl": "https://www.media.mit.edu/projects/rock-talk/overview/",
+      "legacyId": null,
+      "description": null,
+      "tags": [
+        "art",
+        "ethics"
+      ],
+      "position": [
+        34,
+        -1.7,
+        33.75
+      ],
+      "related": []
+    },
+    {
+      "id": "testimony-continues",
+      "title": "Testimony Continues",
+      "format": "Art Installation",
+      "image": "/media/optimized/testimony-continues.webp",
+      "hoverGif": null,
+      "externalDescriptionUrl": null,
+      "legacyId": null,
+      "description": null,
+      "tags": [
+        "art"
+      ],
+      "position": [
+        32.3,
+        -17.0,
+        22.5
+      ],
+      "related": [],
+      "reducedMotionImage": "/media/optimized/testimony-continues-still.png"
+    },
+    {
+      "id": "affective-city",
+      "title": "Affective City",
+      "format": "Wearable",
+      "image": "/media/legacy/creative-affectivecity-thumbnail.png",
+      "hoverGif": null,
+      "externalDescriptionUrl": null,
+      "legacyId": null,
+      "description": null,
+      "tags": [
+        "art"
+      ],
+      "position": [
+        17.0,
+        25.5,
+        45
+      ],
+      "related": []
+    }
+  ],
+  "media": [
+    {
+      "id": "media-1",
+      "title": "Your Tattoos Could Protect You From AI Deepfake Videos...For Now",
+      "outlet": "Allure Magazine",
+      "date": "Aug 12, 2026",
+      "url": "https://www.allure.com/story/tattoos-ai-video-deepfakes-protection",
+      "tags": [
+        "ethics"
+      ]
+    },
+    {
+      "id": "media-2",
+      "title": "From ‘Seeing’ the System to ‘Redesigning’ the System",
+      "outlet": "Hongik University, Invited Talk",
+      "date": "Aug 2026",
+      "url": null,
+      "tags": [
+        "ethics",
+        "art"
+      ]
+    },
+    {
+      "id": "media-3",
+      "title": "Fake Videos Flood Social Media",
+      "outlet": "MBC (Korean National Broadcast)",
+      "date": "Jul 2026",
+      "url": "https://youtu.be/tdrKUsgEb2o?si=fSzK1MRXXYOzUvct",
+      "tags": [
+        "systems"
+      ]
+    },
+    {
+      "id": "media-4",
+      "title": "What’s Taking Form: Unspectacular Feed",
+      "outlet": "MIT Media Lab",
+      "date": "May 2026",
+      "url": "https://www.media.mit.edu/videos/cm-saetbyeol-wtf-2026-06-08/",
+      "tags": [
+        "systems"
+      ]
+    },
+    {
+      "id": "media-5",
+      "title": "The Deepfake Crisis",
+      "outlet": "DigitalFUTURES, Invited Talk",
+      "date": "Mar 2026",
+      "url": "https://www.youtube.com/live/c4AKpMap-Hs?si=62Ew9XQ83XLLY0B7&t=1373",
+      "tags": [
+        "ethics"
+      ]
+    }
+  ]
+}
