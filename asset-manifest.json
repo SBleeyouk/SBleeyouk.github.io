@@ -1,16 +1,21 @@
 {
   "files": {
-    "main.css": "/static/css/main.087aaf09.css",
-    "main.js": "/static/js/main.fab8d369.js",
-    "static/js/453.1407b060.chunk.js": "/static/js/453.1407b060.chunk.js",
-    "static/media/CygnitoMonoRegularRounded.otf": "/static/media/CygnitoMonoRegularRounded.d54f6dcd3562daa2b413.otf",
+    "main.css": "/static/css/main.d6a108c8.css",
+    "main.js": "/static/js/main.2282aa6d.js",
+    "static/media/font-3.ttf": "/static/media/font-3.baa2f906dccb6dcea188.ttf",
+    "static/media/font-2.ttf": "/static/media/font-2.3d2caca3865b8f436214.ttf",
+    "static/media/font-1.ttf": "/static/media/font-1.96215ce43fd0974dfec7.ttf",
+    "static/media/font-0.ttf": "/static/media/font-0.0b7ebb30c248fcda7217.ttf",
+    "static/media/font-4.ttf": "/static/media/font-4.d0a76eeac92256684269.ttf",
+    "static/media/font-6.ttf": "/static/media/font-6.ce710488373c2a1e137c.ttf",
+    "static/media/font-7.ttf": "/static/media/font-7.7c513d251159e60f7ca3.ttf",
+    "static/media/font-5.ttf": "/static/media/font-5.33b2b2c152548493c31a.ttf",
     "index.html": "/index.html",
-    "main.087aaf09.css.map": "/static/css/main.087aaf09.css.map",
-    "main.fab8d369.js.map": "/static/js/main.fab8d369.js.map",
-    "453.1407b060.chunk.js.map": "/static/js/453.1407b060.chunk.js.map"
+    "main.d6a108c8.css.map": "/static/css/main.d6a108c8.css.map",
+    "main.2282aa6d.js.map": "/static/js/main.2282aa6d.js.map"
   },
   "entrypoints": [
-    "static/css/main.087aaf09.css",
-    "static/js/main.fab8d369.js"
+    "static/css/main.d6a108c8.css",
+    "static/js/main.2282aa6d.js"
   ]
 }
